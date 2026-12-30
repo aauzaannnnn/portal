@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Portofolio Faris Ayyas Auzan</title>
+<meta name="claude:search" content="Halaman portofolio pribadi Faris Ayyas Auzan, mahasiswa Sistem Informasi Akuntansi. Berisi proyek aplikasi, keahlian, pengalaman organisasi, pengabdian, dan kontak. Halaman depan berupa kolase foto kegiatan, kartu bersudut tumpul, dan animasi scroll dengan angka serta simbol kode, bernuansa angkasa gelap dengan logo keahlian yang mengorbit planet, warna oranye, hitam, dan biru tua. Personal portfolio, CV online.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+@font-face{font-family:Jakarta;src:url(lib/jakarta.woff2) format('woff2');font-weight:200 800;font-display:swap}
+:root{color-scheme:dark;--hitam:#000;--biru:#233d4d;--oranye:#fe7f2d;--terang:#eaecf0;--b:36px;--s:22px;--gx:max(5vw,16px,env(safe-area-inset-left,0px));--gr:max(5vw,16px,env(safe-area-inset-right,0px))}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:clip}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000;color:var(--terang);font:500 17px/1.55 Jakarta,-apple-system,'Segoe UI',Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}
+h1,h2{font-weight:700;letter-spacing:-.04em;word-spacing:.05em;text-wrap:balance}
+h2{font-size:clamp(38px,5.6vw,76px);line-height:1.04}
+h3{font-size:clamp(20px,1.9vw,25px);line-height:1.22;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}section:focus{outline:none}
+.band{padding:clamp(88px,10vw,150px) var(--gr) clamp(64px,8vw,120px) var(--gx);overflow-x:clip}
+.dalam{max-width:1240px;margin-inline:auto}
+.hitam{background:var(--hitam);color:var(--terang)}.biru{background:var(--biru);color:var(--terang)}.oranye{background:var(--oranye);color:#000}.terang{background:var(--terang);color:#000}
+.lewati{position:absolute;left:-999px;z-index:20;background:#000;color:#fff;padding:12px 18px;border-radius:99px}.lewati:focus{left:8px;top:8px}
+.nihil{font-style:normal;font-weight:500;opacity:.82;border-bottom:1px dashed currentColor}
+
+/* kaca hanya di navigasi dan bingkai PAIS */
+.atas{position:fixed;z-index:5000;top:calc(env(safe-area-inset-top,0px) + 12px);left:0;right:0;display:flex;justify-content:center;pointer-events:none;padding-inline:10px}
+.atas nav{pointer-events:auto;display:flex;padding:4px;border-radius:99px;background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);box-shadow:inset 0 0 0 1px rgba(255,255,255,.6),0 8px 30px rgba(0,0,0,.14)}
+.atas a{display:flex;align-items:center;min-height:44px;padding:0 clamp(11px,1.6vw,20px);border-radius:99px;text-decoration:none;font-weight:600;font-size:15px;color:#000}
+.atas a:hover{background:rgba(255,255,255,.75)}.atas a:active{background:#fff}
+
+.buka{position:relative;height:100svh;min-height:600px;overflow:clip;background:var(--oranye);color:#000}
+.judul{position:absolute;inset:auto var(--gr) clamp(22px,4vh,46px) var(--gx);pointer-events:none}
+h1{font-size:min(9.6vw,17vh,164px);line-height:1;letter-spacing:-.055em;word-spacing:.09em;text-align:center;white-space:nowrap}
+h1 span{display:inline-block}
+.persona{display:flex;align-items:flex-end;justify-content:center;gap:clamp(4px,1vw,16px);margin:0 auto calc(-.2*min(9.6vw,17vh,164px));height:min(62svh,640px)}
+.persona figure{height:88%;display:none}.persona figure.terisi{display:block}.persona figure:nth-child(2){height:100%}
+.persona .wadah{height:100%;-webkit-mask:linear-gradient(#000 78%,transparent 99%);mask:linear-gradient(#000 78%,transparent 99%)}
+h1{position:relative;z-index:1}
+.puzzle{position:absolute;inset:0;overflow:hidden}
+.keping{position:absolute;will-change:transform}.keping>div{position:absolute;inset:0;will-change:transform;--g:transparent,#0003 5%,#0009 10%,#000d 14.5%,#000 18.75%,#000 81.25%,#000d 85.5%,#0009 90%,#0003 95%,transparent;-webkit-mask:linear-gradient(90deg,var(--g)),linear-gradient(var(--g));-webkit-mask-composite:source-in;mask:linear-gradient(90deg,var(--g)),linear-gradient(var(--g));mask-composite:intersect}
+.keping img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.selimut{position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(35,18,8,.28),rgba(35,18,8,0) 24%),linear-gradient(rgba(254,127,45,0) 36%,rgba(254,127,45,.5) 55%,rgba(254,127,45,.9) 72%,var(--oranye) 86%)}
+.hubungi h2{pointer-events:none}
+.persona .isi{height:100%;width:auto;max-width:none;aspect-ratio:auto;object-fit:contain;border-radius:0}
+.kata{display:flex;gap:14px 40px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:clamp(12px,2.4vh,28px)}
+.kata p{max-width:31em;font-size:clamp(16px,1.35vw,19px);line-height:1.45;font-weight:600}
+.tombol{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:99px;background:#000;color:#fff;font-weight:600;text-decoration:none;pointer-events:auto}
+.tombol:hover{background:var(--biru)}.tombol:active{transform:scale(.96)}
+
+.kosong{display:grid;place-content:center;justify-items:center;text-align:center;gap:3px;width:100%;aspect-ratio:var(--r,4/3);border:1.5px dashed currentColor;border-radius:var(--s);padding:12px;font-size:15px;line-height:1.35}
+.kosong b{font-weight:700}.kosong small{font-size:13px;overflow-wrap:anywhere}
+.isi{width:100%;aspect-ratio:var(--r,4/3);object-fit:cover;border-radius:var(--s)}
+.logo{width:96px;flex:none}.logo .kosong,.app .kosong{padding:4px;font-size:13px;line-height:1.2}.logo .kosong small,.app .kosong small{display:none}
+.logo .isi{object-fit:contain;background:none;border-radius:0}
+
+.widget{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:clamp(32px,4vw,56px)}
+.w{border-radius:var(--b);padding:clamp(22px,2.6vw,36px);overflow:hidden}
+.angkasa{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.kacaw{background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(52,104,135,.4));-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),inset 0 1.5px 0 rgba(255,255,255,.34)}
+.susun{display:grid;gap:16px;align-content:stretch}
+.w7{grid-column:span 7}.w5,.foto5{grid-column:span 5}.w4{grid-column:span 4}
+.foto5{padding:0;min-height:280px;position:relative}.foto5 .wadah{position:absolute;inset:0}.foto5 .kosong,.foto5 .isi{height:100%;aspect-ratio:auto;border-radius:var(--b)}.foto5 .isi{object-position:50% 22%}
+.foto5 .kosong{background:rgba(255,255,255,.1)}
+.ringkas{font-size:clamp(20px,2.1vw,29px);line-height:1.4;font-weight:600;letter-spacing:-.02em}
+.kuliah{display:flex;flex-direction:column;justify-content:space-between;gap:26px}.kuliah h3{font-size:clamp(26px,3vw,42px);letter-spacing:-.04em;line-height:1.1}.kuliah h3+p{margin-top:8px}
+.fakta{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;margin-top:24px}.fakta dt{font-size:15px}.fakta dd{font-weight:700;font-size:19px;line-height:1.3}
+.cip{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.cip li{background:rgba(255,255,255,.17);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);border-radius:99px;padding:9px 16px;font-weight:600;font-size:15px}
+.baris{margin-top:14px}.baris div{display:flex;justify-content:space-between;gap:20px;padding:11px 0}.baris div+div{border-top:1px solid color-mix(in srgb,currentColor 22%,transparent)}.baris dd{flex:0 0 auto;max-width:66%;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+
+.tumpuk{display:grid;gap:clamp(16px,2vw,24px);margin-top:clamp(32px,4vw,56px)}
+.dua{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.dua>[data-dari]{display:grid}
+.kp{position:relative;border-radius:var(--b);overflow:hidden;padding:clamp(18px,2vw,28px)}
+.putih{background:linear-gradient(150deg,rgba(255,255,255,.13),rgba(74,120,146,.13)),rgba(8,17,23,.62);box-shadow:inset 0 0 0 1px rgba(255,255,255,.13),inset 0 1.5px 0 rgba(255,255,255,.2)}.putih>h3{margin-top:22px}.putih>h3:first-child{margin-top:4px}.putih>h3+p{margin-top:8px}
+.kt h3{font-size:clamp(34px,4.4vw,60px);letter-spacing:-.045em;line-height:1.05}.kt p{margin-top:16px;max-width:32em}
+.kt li,.poin li{position:relative;padding-left:20px;margin-top:10px}.kt ul,.poin{margin-top:16px}
+.kt li:before,.poin li:before{content:'';position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--oranye)}
+.lb{display:block;width:100%;padding:0;border:0;background:none;color:inherit;cursor:zoom-in;border-radius:var(--s)}
+.lb img{width:100%;border-radius:var(--s)}
+.pais{background:var(--biru);color:var(--terang);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(24px,3.4vw,52px);align-items:center;padding:clamp(22px,4vw,56px)}
+.bulat{position:absolute;width:min(58vw,720px);aspect-ratio:1;border-radius:50%;background:var(--oranye);right:-9%;top:-34%}
+.pais .kt{position:relative}
+.kaca{position:relative;padding:12px;border-radius:34px;background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(26px) saturate(1.5);backdrop-filter:blur(26px) saturate(1.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.42),inset 0 1.5px 0 rgba(255,255,255,.6),0 30px 60px rgba(0,0,0,.28)}
+.layar{display:block;width:100%;padding:0;border:0;background:#000;border-radius:var(--s);overflow:hidden;cursor:zoom-in}
+.rel{display:flex;transition:transform .85s cubic-bezier(.32,.72,0,1)}.layar img{flex:none;width:100%;aspect-ratio:1500/722;object-fit:cover;object-position:0 0}
+.pilih{display:flex;margin-top:12px;padding:4px;border-radius:99px;background:rgba(10,22,30,.62)}
+.pilih button{flex:1;min-height:44px;border:0;border-radius:99px;background:none;color:#fff;font:600 15px Jakarta,Arial,sans-serif;cursor:pointer;padding:0 8px}
+.pilih .jeda{flex:0 0 44px;display:grid;place-items:center}.jeda:before{content:'';width:10px;height:13px;border:solid #fff;border-width:0 3.5px}.jeda.henti:before{width:0;height:0;border-width:7.5px 0 7.5px 12px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.pilih button:hover{background:rgba(255,255,255,.14)}.pilih button[aria-pressed=true]{background:#fff;color:#000}
+.edu{background:var(--oranye);color:#000;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(22px,4vw,56px)}
+.edu .baris{margin-top:24px}
+.bukti{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.bukti .lb{padding:8px 8px 12px;background:rgba(255,255,255,.3);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5);font:600 14px/1.3 Jakarta,Arial,sans-serif;color:#000}.bukti .lb:hover{background:rgba(255,255,255,.55)}.bukti img{aspect-ratio:4/3;object-fit:cover;object-position:50% 0;border-radius:15px}.bukti .lb:nth-child(2) img{object-position:0 0}
+.bukti span{display:block;margin-top:8px}
+.empat{grid-template-columns:repeat(4,minmax(0,1fr))}.empat>div{display:grid}.empat .lb img{aspect-ratio:4/3;object-fit:cover;object-position:50% 12%}
+#sertifikat{padding-bottom:0}.kub img{aspect-ratio:16/9;object-fit:cover;object-position:50% 88%}
+.hp{display:flex;justify-content:center;gap:clamp(12px,1.6vw,22px);margin-bottom:calc(-1*clamp(60px,9vw,130px))}
+.hp .lb{width:min(47%,240px);border-radius:40px}.hp .lb+.lb{margin-top:48px}
+.hp img{border:7px solid #000;border-radius:40px;background:#fff}
+.bot{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center;overflow:clip}.bot h3{font-size:clamp(28px,3.4vw,48px);line-height:1.08;margin-bottom:12px}.bot>div>p{font-size:clamp(17px,1.5vw,20px)}.bot .hp{margin:clamp(4px,1.4vw,20px) 0}.bot .hp .lb{width:min(100%,264px)}.bot .hp img{display:block;height:auto;border-width:8px;border-radius:46px;box-shadow:0 0 0 1.5px #7b8791,0 18px 40px rgba(0,0,0,.45)}.app{display:grid;grid-template-columns:minmax(0,1fr);gap:24px 40px}.app li{display:flex;gap:20px;align-items:center}.app figure{width:104px;flex:none}.app .isi,.app .kosong{border-radius:24px}.app p{margin-top:4px;font-size:16px}
+
+.petunjuk{margin-top:18px;max-width:38em}
+.ajar h4{margin:0;line-height:1.35}.ajar>h4{font-size:19px;letter-spacing:-.02em}.topik{margin-top:10px}.topik>div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 20px;padding:13px 0;border-top:1px solid rgba(0,0,0,.3)}.topik h4{font-size:16px;line-height:1.45}.topik p{font-size:16px;line-height:1.45}
+.jalur{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--s)}.jalur::-webkit-scrollbar{display:none}.jalur .lb{flex:none;width:100%;scroll-snap-align:start;scroll-snap-stop:always}.jalur img{display:block;height:auto}.gulir+h3{margin-top:22px}.alat{margin-top:16px;padding:0;list-style:none}.alat li{padding:7px 14px;margin:0}
+.orbit{position:relative;height:clamp(500px,46vw,640px);margin-top:12px;touch-action:pan-y;cursor:grab;user-select:none}.orbit:active{cursor:grabbing}
+.ring{position:absolute;left:50%;top:50%;border:1.5px solid rgba(234,236,240,.2);border-radius:50%}.ring:nth-child(1){border-color:rgba(254,127,45,.5)}
+.bola{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:50;pointer-events:none}
+.sat{position:absolute;left:0;top:0;width:104px;margin:-46px 0 0 -52px;padding:0;border:0;background:none;color:inherit;font:600 14px/1.2 Jakarta,Arial,sans-serif;cursor:pointer;display:grid;justify-items:center;gap:7px;will-change:transform}
+.ik{width:72px;height:72px;border-radius:20px;background:#fff;color:#000;display:grid;place-items:center;font-size:14px;font-weight:700;letter-spacing:-.03em;box-shadow:0 10px 28px rgba(0,0,0,.45);transition:box-shadow .25s}
+.ik svg,.ik img{width:42px;height:42px}.sat:hover .ik,.sat[aria-pressed=true] .ik{box-shadow:0 0 0 4px var(--oranye),0 10px 28px rgba(0,0,0,.45)}
+.ketsat{max-width:34em;margin:8px auto 0;text-align:center;min-height:92px}.ketsat h3{font-size:clamp(26px,3vw,40px);letter-spacing:-.04em}.ketsat p{margin-top:6px}
+.lunak{margin:36px auto 0;max-width:42em;text-align:center}
+
+.waktu{margin-top:10px;font-size:15px}
+.kop{display:flex;gap:18px;align-items:center}.kop p{margin-top:4px}
+.hima{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center}
+.hima>figure .wadah,.hima>figure .kosong,.hima>figure .isi{height:100%;min-height:300px;aspect-ratio:auto}.hima>figure{height:100%}
+.idx{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.hima>.lb{height:auto;aspect-ratio:1/1;align-self:center}.hima>.lb img{width:100%;height:100%;object-fit:cover}
+.prodi{width:min(330px,100%)!important}.logo[data-foto=himadisa],.logo[data-foto=badan-mentoring]{width:116px}.lebar{width:150px}.lebar .isi{padding:0;border-radius:0;filter:brightness(1.3)}
+details{margin-top:18px;border-radius:var(--s);background:rgba(255,255,255,.09);padding:0 18px}
+summary{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:'';width:9px;height:9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s}details[open] summary:after{transform:rotate(225deg) translate(-3px,-3px)}
+.panitia{margin:0;border-radius:var(--b);padding:8px clamp(18px,2vw,28px)}.panitia summary{font-size:clamp(20px,1.9vw,25px);letter-spacing:-.025em;min-height:64px}
+details .baris{margin:0;padding-bottom:10px;font-size:15px}
+.album{margin:clamp(24px,3vw,40px) calc(-1*var(--gr)) 0 calc(-1*var(--gx))}
+.geser{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gx);padding:4px var(--gr) 14px var(--gx);scrollbar-width:none}.geser::-webkit-scrollbar{display:none}
+.geser figure{flex:none;scroll-snap-align:start;width:min(78vw,440px)}.geser img{aspect-ratio:4/3;object-fit:cover;border-radius:30px}.geser .lb{border-radius:30px}
+figcaption{font-size:15px;padding:10px 4px 0}
+.panah{display:flex;gap:10px;justify-content:center;margin-top:12px}.panah button{min-height:48px;padding:0 22px;border:0;border-radius:99px;background:#fff;color:#000;font:600 15px Jakarta,Arial,sans-serif;cursor:pointer}.panah button:hover{background:#000;color:#fff}
+
+.hubungi h2{font-size:clamp(46px,9vw,132px);line-height:.98}
+.sapa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(20px,4vw,60px);margin-top:clamp(28px,4vw,52px)}
+.sapa span{display:block;font-size:clamp(56px,9.5vw,136px);line-height:1.15;font-weight:700;letter-spacing:-.055em;color:var(--oranye)}.sapa span[lang=ar]{letter-spacing:0;text-align:left;font-family:'Segoe UI',Tahoma,'Geeza Pro','Noto Sans Arabic',Arial,sans-serif;font-size:clamp(50px,8.4vw,120px);line-height:1.3}
+.sapa h3{margin-top:10px}.sapa p{margin-top:4px}
+#kontak{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end}#kontak .dalam{width:100%}
+.rakit{position:absolute;left:0;bottom:0;width:100%;height:calc(100% + 85svh);pointer-events:none}#bahasa .dalam,#kontak .dalam{position:relative;z-index:1}
+.tautan{display:flex;justify-content:space-between;gap:24px clamp(20px,5vw,80px);margin-top:clamp(28px,4vw,56px)}.tautan li{flex:1}
+.tautan a{display:grid;justify-items:center;text-align:center;gap:4px;text-decoration:none;position:relative;border-radius:28px;padding-bottom:12px}
+.lg{display:block;width:min(100%,270px);aspect-ratio:1;margin-bottom:14px}.tautan b{font-size:clamp(20px,1.9vw,26px);letter-spacing:-.025em}.tautan .nilai{overflow-wrap:anywhere;font-size:clamp(13px,1.38vw,17px)}.tautan a[href]:hover .nilai{text-decoration:underline}
+footer{margin-top:56px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}footer address{flex:1 0 100%;font-style:normal;max-width:40em;margin-bottom:14px}footer address b{display:block;font-size:19px;letter-spacing:-.02em;margin-bottom:4px}footer address i{font-style:normal}footer a{display:inline-flex;align-items:center;min-height:44px}
+
+dialog{border:0;padding:12px;border-radius:32px;background:#000;color:#fff;max-width:96vw;max-height:94dvh;overflow:auto}dialog::backdrop{background:#000000c9}
+dialog img{max-width:min(92vw,1500px);max-height:78dvh;width:auto;margin:auto;border-radius:22px}dialog.dok img{max-height:none;width:min(88vw,900px);max-width:100%}dialog.dok div{position:sticky;bottom:-12px;background:#000}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:12px 6px 2px 10px}
+dialog button{min-height:46px;padding:0 22px;border-radius:99px;background:var(--oranye);color:#000;border:0;font:600 15px Jakarta,Arial,sans-serif;cursor:pointer}
+
+@media(max-width:900px){
+:root{--b:30px}
+.w7,.w5,.foto5{grid-column:span 12}.w4{grid-column:span 12}.foto5{aspect-ratio:3/2;min-height:0}
+.pais,.edu,.hima,.idx,.bot,.dua,.app{grid-template-columns:minmax(0,1fr)}
+.bulat{width:110vw;top:auto;bottom:-32%;right:-40%}
+}
+@media(max-width:1000px){.empat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.kacaw{-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(max-width:600px){
+.orbit{height:640px}.ik{width:58px;height:58px;border-radius:17px;font-size:13px}.ik svg,.ik img{width:33px;height:33px}.sat{width:88px;margin:-38px 0 0 -44px;font-size:13px}
+.tautan .nilai{font-size:min(14.5px,3.65vw)}.tautan a{grid-template-columns:112px minmax(0,1fr)!important;column-gap:16px!important}.tautan .lg{width:112px!important}.sapa{grid-template-columns:minmax(0,1fr)}.tautan{flex-direction:column}.tautan a{grid-template-columns:132px minmax(0,1fr);justify-items:start;text-align:left;align-items:center;column-gap:20px}.lg{grid-row:1/3;width:132px;margin:0}.tautan b{align-self:end}.tautan .nilai{align-self:start}
+.empat{grid-template-columns:minmax(0,1fr)}
+.atas nav{width:100%;max-width:440px}.atas a{flex:1 1 auto;justify-content:center;font-size:min(14px,3.5vw);letter-spacing:-.01em;padding-inline:4px}
+h1{font-size:min(16.4vw,9.5svh);line-height:.98;white-space:normal;text-align:left;text-wrap:wrap}h1 span:last-child{display:block;width:max-content}
+.persona{height:min(56svh,calc(100svh - 370px));margin-bottom:-14px}.persona .wadah{-webkit-mask:linear-gradient(#000 86%,transparent);mask:linear-gradient(#000 86%,transparent)}
+.kata{margin-top:14px}.kata p{font-size:min(16px,4.05vw)}
+/* kartu lebih pekat di HP supaya angka di latar tidak menabrak tulisan */
+.kacaw{background:linear-gradient(145deg,#35525f,#25485d)}.putih{background:#142129}
+.edu .baris dd{text-wrap:balance}.edu .baris div:not(:last-child) dd{white-space:nowrap;flex:none}.edu .hp{padding-bottom:4px}
+.selimut{background:linear-gradient(rgba(35,18,8,.42),rgba(35,18,8,.12) 30%,rgba(35,18,8,0) 45%),linear-gradient(rgba(254,127,45,.12) 20%,rgba(254,127,45,.62) 46%,rgba(254,127,45,.96) 62%,var(--oranye) 68%)}
+.topik>div{grid-template-columns:minmax(0,1fr)}.kaca{padding:8px;border-radius:26px}.pilih button{font-size:13px;padding:0 4px;line-height:1.15}.bukti{gap:8px}.bukti .lb{font-size:13px;padding:6px 6px 10px}
+.logo{width:80px}.app figure{width:92px}}
+@media(min-width:901px){.tautan{column-gap:clamp(12px,3.4vw,80px)}.tautan .nilai{white-space:nowrap}}
+
+.jfp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(22px,3vw,44px);align-items:center}@media(max-width:900px){.jfp{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:901px){.balik{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.balik .gulir{order:2}}
+.jenis{font-weight:700;color:var(--oranye);margin:4px 0 10px;line-height:1.35}.edu .jenis,.pais .jenis{color:inherit}.kata p span{font-weight:500}.duaajar{display:grid;grid-template-columns:1fr 1fr;gap:20px 36px}.duaajar .topik>div{grid-template-columns:minmax(0,1fr)}@media(max-width:700px){.duaajar{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<a class="lewati" href="#proyek">Langsung ke proyek</a>
+<header class="atas"><nav aria-label="Navigasi utama"><a class="opsi" href="#tentang">Tentang</a><a href="#proyek">Proyek</a><a href="#pengabdian">Pengabdian</a><a href="#organisasi">Organisasi</a><a href="#kontak">Kontak</a></nav></header>
+<canvas class="angkasa" aria-hidden="true"></canvas>
+<main>
+<section class="buka" id="awal">
+<div class="puzzle" aria-hidden="true"></div><div class="selimut"></div>
+<div class="judul">
+<div class="persona"><figure data-foto="persona-sma" data-ket="Foto SMA"></figure><figure data-foto="persona-ketua-himpunan" data-ket="Foto ketua himpunan"></figure><figure data-foto="persona-sehari-hari" data-ket="Foto sehari-hari"></figure></div>
+<h1 aria-label="Faris Ayyas Auzan"><span aria-hidden="true">Faris</span> <span aria-hidden="true">Ayyas</span> <span aria-hidden="true">Auzan</span></h1>
+<div class="kata"><p>Paham pembukuannya, bisa bikin aplikasinya.<br><span>Sistem Informasi Akuntansi, Telkom University</span></p><a class="tombol" href="#proyek">Lihat proyek</a></div></div>
+
+</section>
+
+<section class="band" id="tentang" data-bg="#000"><div class="dalam"><h2>Tentang saya</h2>
+<div class="widget">
+<div class="w kacaw w7"><p class="ringkas">Mahasiswa semester 5 dengan minat di akuntansi, sistem informasi, dan sumber daya manusia. Terbiasa mengembangkan aplikasi berbasis PHP, serta memakai Google Workspace dan AI untuk otomasi pekerjaan administratif.</p></div>
+<figure class="w foto5" data-foto="tentang-saya" data-ket="Foto Tentang saya"></figure>
+<div class="w oranye w7 kuliah"><figure class="logo prodi" data-foto="d3-sistem-informasi-akuntansi" data-map="logo" data-ket="Logo D3 SIA" data-r="4.5"></figure><div><h3>D3 Sistem Informasi Akuntansi</h3><p>Fakultas Ilmu Terapan, Telkom University</p></div>
+<div class="duaajar"><div class="ajar"><h4>Di akuntansi</h4><div class="topik"><div><h4>Pencatatan</h4><p>Dari jurnal umum dan buku besar sampai laporan laba rugi, neraca, dan arus kas.</p></div><div><h4>Perpajakan</h4><p>Menghitung dan melaporkan pajak: PPh 21, PPN, SPT Tahunan, dan lainnya.</p></div><div><h4>Software</h4><p>Accurate, Zahir, dan SAP ERP.</p></div></div></div><div class="ajar"><h4>Di sistem informasi</h4><div class="topik"><div><h4>Analisis sistem</h4><p>Menggambar alur dengan use case, activity, class, dan sequence diagram.</p></div><div><h4>Basis data</h4><p>Merancang ERD, lalu membangunnya di MySQL.</p></div><div><h4>Aplikasi web</h4><p>PHP native, lalu Laravel. Tampilannya dirancang dulu di Figma.</p></div></div></div></div>
+<div><dl class="fakta"><div><dt>Masuk</dt><dd data-isi="tahunMasukKuliah" data-ket="tahun"></dd></div><div><dt>Semester</dt><dd>5</dd></div><div><dt>IPK sementara</dt><dd data-isi="ipk" data-ket="IPK"></dd></div><div><dt>Beasiswa jalur masuk</dt><dd data-isi="beasiswa" data-ket="nama"></dd></div></dl></div></div>
+<div class="w5 susun"><div class="w kacaw"><h3>Mata kuliah relevan</h3><ul class="cip"><li>Pengantar Akuntansi</li><li>Prinsip Akuntansi</li><li>Komputer Akuntansi</li><li>Perpajakan</li><li>Manajemen Keuangan</li><li>Statistika</li><li>Accurate</li><li>SAP ERP</li><li>Pemrograman Web</li><li>Basis Data</li><li>Pengujian Perangkat Lunak</li></ul></div>
+<div class="w kacaw"><h3>SMP dan SMA IT Ash-Shiddiiqi</h3><p>Boarding school di Batanghari, Jambi</p><dl class="baris"><div><dt>Jurusan</dt><dd data-isi="jurusanSMA" data-ket="jurusan"></dd></div><div><dt>Tahun</dt><dd data-isi="tahunSMA" data-ket="tahun"></dd></div><div><dt>Setoran hafalan 10 juz</dt><dd>2024</dd></div></dl></div></div>
+</div></div></section>
+
+<section class="band" id="proyek" data-bg="#10212b"><div class="dalam"><h2>Proyek</h2>
+<div class="tumpuk">
+<div data-dari="kanan"><article class="kp pais"><div class="bulat"></div>
+<div class="kt"><h3>PAIS</h3><p class="jenis">Capstone, mata kuliah Proyek Terapan</p><p>Sistem manajemen aset untuk Prodi D3 Sistem Informasi Akuntansi, yang sekaligus menjadi mitra proyeknya.</p><ul><li>Mencatat aset, peminjaman, pengembalian, dan kondisi aset</li><li>Pemindai barcode membuat peminjaman dan pengembalian lebih cepat</li></ul></div>
+<div class="kaca"><button class="layar"><span class="rel"><img src="foto/pais-dashboard.webp" width="1500" height="710" alt="Dashboard PAIS berisi ringkasan aset dan peminjaman terbaru, nama peminjam disamarkan"><img src="foto/pais-scan.webp" width="1500" height="735" alt="Form peminjaman aset PAIS dengan pemindai barcode"><img src="foto/pais-login.webp" width="1500" height="722" alt="Halaman masuk aplikasi PAIS"></span></button>
+<div class="pilih" role="group" aria-label="Pilih tampilan PAIS"><button aria-pressed="true">Dashboard</button><button aria-pressed="false">Peminjaman</button><button aria-pressed="false">Halaman masuk</button><button class="jeda" aria-label="Jeda putar otomatis"></button></div></div>
+</article></div>
+
+<div data-dari="kiri"><article class="kp putih bot"><div><h3>Cekaset SIA, bot Telegram</h3><p class="jenis">Lanjutan dari PAIS</p><p>Staf prodi bisa memantau aset langsung dari HP, tanpa membuka aplikasinya. Bisa lewat perintah cepat, bisa juga dengan mengobrol biasa.</p><ul class="poin"><li>/aset untuk melihat aset yang tersedia beserta lokasinya</li><li>/telat untuk melihat aset yang terlambat dikembalikan</li><li>Tanya bebas seperti chat biasa, misalnya kondisi barang, dan Gemini yang menjawab</li></ul><ul class="cip alat" aria-label="Alat yang dipakai"><li>Laravel</li><li>Gemini</li><li>Telegram Bot</li></ul></div><div class="hp"><button class="lb"><img src="foto/bot-telegram.webp" width="780" height="1688" loading="lazy" alt="Percakapan dengan bot Cekaset SIA yang menampilkan daftar 11 aset tersedia dan lokasinya"></button></div></article></div>
+<div data-dari="kiri"><article class="kp edu"><div class="kt"><h3>EduTrack</h3><p class="jenis">Studi kasus, mata kuliah Desain Antarmuka Pengguna</p><p>Tugas besarnya mencari studi kasus nyata, dan tim kami yang berenam memilih Pesantren Modern Daarul Uluum Lido di Bogor. Hasilnya rancangan aplikasi mobile supaya wali santri bisa memantau pendidikan dan kegiatan anaknya. Pihak pesantren lalu menerima rancangan ini untuk digunakan.</p>
+<dl class="baris"><div><dt>Pencatatan hak cipta</dt><dd>No. 000895704</dd></div><div><dt>Pemegang hak cipta</dt><dd>Universitas Telkom</dd></div><div><dt>Diumumkan</dt><dd>19 Mei 2025</dd></div><div><dt>Digunakan oleh</dt><dd>Pesantren Modern Daarul Uluum Lido, Bogor</dd></div></dl>
+<div class="bukti"><button class="lb dok"><img src="foto/hki-edutrack.webp" width="1076" height="1522" alt="Surat Pencatatan Ciptaan EduTrack dari Kementerian Hukum, alamat pencipta dan kode QR ditutup"><span>Sertifikat HKI</span></button><button class="lb dok"><img src="foto/hki-lampiran.webp" width="996" height="513" alt="Lampiran pencipta EduTrack, Faris Ayyas Auzan di nomor 6, alamat ditutup"><span>Daftar pencipta</span></button><button class="lb dok"><img src="foto/sk-edutrack.webp" width="1105" height="1292" alt="Surat pernyataan penggunaan EduTrack oleh Pesantren Modern Daarul Uluum Lido"><span>SK penggunaan</span></button></div></div>
+<div class="hp"><button class="lb"><img src="foto/edutrack-1.webp" width="364" height="794" alt="Layar pembuka EduTrack"></button><button class="lb"><img src="foto/edutrack-2.webp" width="393" height="852" alt="Beranda EduTrack berisi tagihan dan pengumuman pesantren"></button></div></article></div>
+
+<div class="dua">
+<div data-dari="kiri"><article class="kp putih"><div class="gulir"><div class="jalur" tabindex="0" role="group" aria-label="Tampilan Pembayaran SPP"><button class="lb"><img src="foto/spp-depan.webp" width="1440" height="900" loading="lazy" alt="Halaman depan aplikasi Pembayaran SPP Pondok Pesantren Ash-Shiddiiqi"></button><button class="lb"><img src="foto/spp-wali.webp" width="1440" height="900" loading="lazy" alt="Beranda wali murid berisi tagihan dan riwayat pembayaran SPP, data contoh"></button><button class="lb"><img src="foto/spp-dashboard.webp" width="1440" height="900" loading="lazy" alt="Dashboard tata usaha berisi ringkasan kas dan status pembayaran, data contoh"></button><button class="lb"><img src="foto/spp-jurnal.webp" width="1440" height="900" loading="lazy" alt="Jurnal umum yang terbentuk otomatis dari transaksi, data contoh"></button></div><div class="pilih" role="group" aria-label="Pilih tampilan SPP"><button aria-pressed="true">Halaman depan</button><button aria-pressed="false">Wali murid</button><button aria-pressed="false">Tata usaha</button><button aria-pressed="false">Jurnal</button></div></div><h3>Pembayaran SPP Pondok Pesantren Ash-Shiddiiqi Jambi</h3><p class="jenis">Tugas Akhir, sedang dirancang</p><p>Aplikasi web untuk membayar SPP lewat payment gateway, dengan hak akses untuk wali murid, kepala pondok, administrasi, dan tata usaha. Tagihan yang terbit langsung tercatat di jurnal. Data di layar hanya contoh.</p></article></div>
+<div data-dari="kanan"><article class="kp putih"><div class="gulir"><div class="jalur" tabindex="0" role="group" aria-label="Tampilan POS STC"><button class="lb"><img src="foto/stc-depan.webp" width="1440" height="900" loading="lazy" alt="Halaman depan POS STC"></button><button class="lb"><img src="foto/stc-kasir.webp" width="1440" height="900" loading="lazy" alt="Halaman kasir POS STC berisi menu minuman dan pesanan"></button><button class="lb"><img src="foto/stc-dashboard.webp" width="1440" height="900" loading="lazy" alt="Dashboard admin POS STC berisi pemasukan dan daftar transaksi"></button><button class="lb"><img src="foto/stc-menu.webp" width="1440" height="900" loading="lazy" alt="Halaman kelola menu POS STC"></button><button class="lb"><img src="foto/stc-data.webp" width="1440" height="900" loading="lazy" alt="Google Spreadsheet yang menjadi basis data transaksi POS STC"></button></div><div class="pilih" role="group" aria-label="Pilih tampilan POS STC"><button aria-pressed="true">Depan</button><button aria-pressed="false">Kasir</button><button aria-pressed="false">Laporan</button><button aria-pressed="false">Menu</button><button aria-pressed="false">Data</button></div></div><h3>POS STC</h3><p class="jenis">Permintaan pemilik UMKM</p><p>Pemilik usaha minuman kecil ini butuh aplikasi kasir yang sederhana dan langsung bisa dipakai. Dibuat dengan vibe coding dan berjalan di Google Apps Script. Google Sheets menjadi database-nya, sedangkan Google Drive menyimpan foto menu dan bukti pembayaran.</p><ul class="cip alat" aria-label="Alat yang dipakai"><li>Claude</li><li>Gemini</li><li>Apps Script</li><li>Google Sheets</li><li>Google Drive</li><li>Google Sites</li></ul></article></div>
+</div>
+<div data-dari="kiri"><article class="kp putih jfp"><div class="gulir"><div class="jalur" tabindex="0" role="group" aria-label="Tampilan Japfapos"><button class="lb"><img src="foto/jfp-dashboard.webp" width="1440" height="900" loading="lazy" alt="Dashboard Japfapos berisi total penjualan dan grafik per bulan, data contoh"></button><button class="lb"><img src="foto/jfp-pembelian.webp" width="1440" height="900" loading="lazy" alt="Daftar pembelian part ke supplier, data contoh"></button><button class="lb"><img src="foto/jfp-booking.webp" width="1440" height="900" loading="lazy" alt="Daftar booking servis truk berisi keluhan dan rekomendasi tindakan, data contoh"></button><button class="lb"><img src="foto/jfp-buku.webp" width="1440" height="900" loading="lazy" alt="Buku besar yang memuat debit dan kredit tiap akun, data contoh"></button></div><div class="pilih" role="group" aria-label="Pilih tampilan Japfapos"><button aria-pressed="true">Dashboard</button><button aria-pressed="false">Pembelian</button><button aria-pressed="false">Booking</button><button aria-pressed="false">Buku besar</button></div></div><div><h3>Japfapos</h3><p class="jenis">Studi kasus, belajar Laravel dan Filament</p><p>Studi kasusnya bengkel Japfa, tempat truk perusahaan dicatat dan diservis. Sistem ini mengurus booking servis, pembelian part seperti ban dan setir, sampai jurnalnya. Ini proyek pertama kami memakai framework, dikerjakan tim berlima dengan data contoh.</p><ul class="poin"><li>Bagian saya: produk, kasir, dan pembelian</li><li>Membuat PDF dan invoice email untuk transaksi pembelian</li><li>Menyusun statistik dan grafik penjualan di dashboard</li></ul><ul class="cip alat" aria-label="Alat yang dipakai"><li>Laravel</li><li>Filament</li><li>MySQL</li></ul></div></article></div>
+<div data-dari="kanan"><article class="kp putih jfp balik"><div class="gulir"><div class="jalur" tabindex="0" role="group" aria-label="Tampilan Airin Clinic"><button class="lb"><img src="foto/airin-dashboard.webp" width="1440" height="900" loading="lazy" alt="Dashboard Airin Clinic berisi ringkasan reservasi, layanan, produk, dan pelanggan, data contoh"></button><button class="lb"><img src="foto/airin-pembelian.webp" width="1440" height="900" loading="lazy" alt="Riwayat pembelian produk ke vendor, data contoh"></button><button class="lb"><img src="foto/airin-laporan.webp" width="1440" height="900" loading="lazy" alt="Laporan analisis pembelian berisi produk terbanyak dibeli dan vendor teraktif, data contoh"></button><button class="lb"><img src="foto/airin-jurnal.webp" width="1440" height="900" loading="lazy" alt="Laporan jurnal umum Januari 2025 berisi akun, debit, dan kredit, data contoh"></button></div><div class="pilih" role="group" aria-label="Pilih tampilan Airin Clinic"><button aria-pressed="true">Dashboard</button><button aria-pressed="false">Pembelian</button><button aria-pressed="false">Laporan</button><button aria-pressed="false">Jurnal</button></div></div><div><h3>Airin Clinic</h3><p class="jenis">Studi kasus, belajar PHP dasar</p><p>Airin Clinic adalah klinik kecantikan yang menjadi studi kasus kami untuk belajar membuat aplikasi dari nol dengan PHP dasar, tanpa framework. Proyek ini murni untuk pembelajaran, jadi fokusnya di alur transaksi dan pencatatan, bukan tampilan. Dikerjakan tim berlima dengan data sampel klinik.</p><ul class="poin"><li>Bagian saya: vendor, pembelian, dan laporan pembelian</li><li>Setiap pembelian langsung tercatat di jurnal umum</li><li>Aplikasinya juga mencakup reservasi, penjualan, pembayaran, dan retur</li></ul><ul class="cip alat" aria-label="Alat yang dipakai"><li>PHP native</li><li>MySQL</li><li>Bootstrap</li></ul></div></article></div>
+</div></div></section>
+
+<section class="band" id="keahlian" data-bg="#000"><div class="dalam"><h2>Keahlian</h2>
+<p class="petunjuk">Orbit dalam untuk akuntansi, orbit luar untuk sistem informasi dan kerja harian. Putar planetnya, lalu pilih satu logo.</p>
+<div class="orbit"><div class="ring"></div><div class="ring"></div><canvas class="bola" aria-hidden="true"></canvas>
+<button class="sat" data-ring="0" data-ikon="excel" data-d="VLOOKUP, IF, COUNTIF, AVERAGE, dan fungsi teks." aria-pressed="false"><span class="ik"></span><b>Excel</b></button>
+<button class="sat" data-ring="0" data-ikon="" data-d="Software akuntansi yang dipelajari di mata kuliah Komputer Akuntansi." aria-pressed="false"><span class="ik"><img src="logo/accurate.webp" width="192" height="192" alt=""></span><b>Accurate</b></button>
+<button class="sat" data-ring="0" data-ikon="sap" data-d="Bersertifikat SAP01, SAP Overview (2026). Sertifikasi SAP AC1 sedang berjalan." aria-pressed="false"><span class="ik"></span><b>SAP ERP</b></button>
+<button class="sat" data-ring="0" data-ikon="" data-d="Software akuntansi yang dipelajari di mata kuliah Komputer Akuntansi." aria-pressed="false"><span class="ik"><img src="logo/zahir.webp" width="192" height="192" alt=""></span><b>Zahir</b></button>
+<button class="sat" data-ring="1" data-ikon="php" data-d="PHP native tanpa framework, dipakai di Airin Clinic." aria-pressed="false"><span class="ik"></span><b>PHP</b></button>
+<button class="sat" data-ring="1" data-ikon="word" data-d="Menyusun laporan dan dokumen kuliah, termasuk Tugas Akhir." aria-pressed="false"><span class="ik"></span><b>Word</b></button>
+<button class="sat" data-ring="1" data-ikon="css" data-d="Menata tampilan aplikasi web." aria-pressed="false"><span class="ik"></span><b>CSS</b></button>
+<button class="sat" data-ring="1" data-ikon="sheets" data-d="Mendata kegiatan organisasi, juga menjadi basis data aplikasi POS STC." aria-pressed="false"><span class="ik"></span><b>Google Sheets</b></button>
+<button class="sat" data-ring="1" data-ikon="js" data-d="Tingkat dasar." aria-pressed="false"><span class="ik"></span><b>JavaScript</b></button>
+<button class="sat" data-ring="1" data-ikon="docs" data-d="Menyusun dokumen bersama tim." aria-pressed="false"><span class="ik"></span><b>Google Docs</b></button>
+<button class="sat" data-ring="1" data-ikon="python" data-d="Tingkat dasar." aria-pressed="false"><span class="ik"></span><b>Python</b></button>
+<button class="sat" data-ring="1" data-ikon="gemini" data-d="Otomasi pekerjaan dengan AI, juga dipakai di bot Telegram info aset." aria-pressed="false"><span class="ik"></span><b>Gemini</b></button>
+<button class="sat" data-ring="1" data-ikon="claude" data-d="Asisten AI untuk menulis kode dan mempercepat pekerjaan." aria-pressed="false"><span class="ik"></span><b>Claude</b></button>
+</div>
+<div class="ketsat" aria-live="polite"><h3></h3><p></p></div>
+<p class="lunak">Juga terbiasa dengan kepemimpinan, komunikasi, public relations, master of ceremony, dan evaluasi kinerja tim.</p>
+</div></section>
+
+<section class="band" id="sertifikat" data-bg="#1b3140"><div class="dalam"><h2>Sertifikat</h2><div class="tumpuk empat">
+<div data-dari="kiri"><article class="kp putih"><button class="lb dok"><img src="foto/hki-edutrack.webp" width="1076" height="1522" alt="Surat Pencatatan Ciptaan EduTrack dari Kementerian Hukum, alamat pencipta dan kode QR ditutup"></button><h3>Hak cipta EduTrack</h3><p>Kementerian Hukum, 2025</p></article></div>
+<div data-dari="kiri"><article class="kp putih"><button class="lb dok"><img src="foto/sertifikat-sap.webp" width="1212" height="1756" style="object-position:50% 16%" alt="Certificate of Accomplishment SAP University Partnership Program, Faris Ayyas Auzan menyelesaikan kursus SAP01 SAP Overview, 19 Mei 2026"></button><h3>SAP01, SAP Overview</h3><p>SAP University Partnership Program, Mei 2026</p><p>SAP AC1 dalam proses sertifikasi.</p></article></div>
+<div data-dari="kanan"><article class="kp putih"><button class="lb dok"><img src="foto/sertifikat-yri.webp" width="1400" height="990" style="object-position:50% 40%" alt="Certificate of Appreciation, Faris Ayyas Auzan sebagai Best Staff of Public Relations Youth Ranger Jawa Barat, September 2026"></button><h3>Best Staff of Public Relations</h3><p>Youth Ranger Jawa Barat, September 2026</p></article></div>
+<div data-dari="kanan"><article class="kp putih"><button class="lb dok"><img src="foto/sertifikat-besas.webp" width="1060" height="1500" alt="Sertifikat penghargaan Presiden Badan Eksekutif Siswa Ash-Shiddiiqi tahun 2022-2023"></button><h3>Penghargaan Presiden BES-AS</h3><p>SMA IT Ash-Shiddiiqi, 2024</p></article></div>
+</div></div></section>
+
+<section class="band" id="pengabdian" data-bg="#10212b"><div class="dalam"><h2>Pengabdian masyarakat</h2><div class="dua tumpuk">
+<div data-dari="kiri"><article class="kp putih"><button class="lb"><img src="foto/sd-mengajar.webp" width="1500" height="1480" style="aspect-ratio:16/11;object-fit:cover;object-position:50% 18%" alt="Mengajar di depan kelas SD"></button><h3>Khidmah Ijtima'iyah</h3><p>Program pengabdian masyarakat SMA IT Ash-Shiddiiqi, 2024. Tinggal 10 hari di perkampungan Bajubang, Jambi.</p><ul class="poin"><li>Mengajar siswa kelas 4, 5, dan 6 di SD YKPP</li><li>Mengajar ngaji di TPQ sekitar dan Masjid Bajubang</li><li>Menghidupkan kembali masjid sebagai tempat berkumpul warga dan anak-anak</li></ul></article></div>
+<div data-dari="kanan"><article class="kp putih"><button class="lb kub"><img src="foto/abdimas.webp" width="1800" height="1350" loading="lazy" alt="Tim pengabdian masyarakat Telkom University memegang spanduk pelatihan AR Kublox di SDIT Fithrah Insani 2, 9 Juni 2026"></button><h3>Pelatihan media pembelajaran AR Kublox</h3><p>Panitia pengabdian masyarakat Telkom University di SDIT Fithrah Insani 2, Baleendah. Melatih guru SD memakai AR Kublox untuk mendukung pembelajaran matematika.</p><p class="waktu"><i data-isi="waktuKubox" data-ket="bulan dan tahun"></i></p></article></div>
+</div></div></section>
+
+<section class="band org" id="organisasi" data-bg="#000"><div class="dalam"><h2>Organisasi</h2>
+<div class="tumpuk">
+<div data-dari="kanan"><article class="kp putih hima"><button class="lb"><img loading="lazy" src="foto/himadisa.webp" width="720" height="1280" style="object-position:50% 92%" alt="Kebersamaan pengurus HIMADISA 2026"></button><div>
+<div class="kop"><figure class="logo" data-foto="himadisa" data-map="logo" data-ket="Logo HIMADISA" data-r="1"></figure><div><h3>Ketua Himpunan, HIMADISA</h3><p>Januari sampai Desember 2026</p></div></div>
+<ul class="poin"><li>Memimpin 20 pengurus inti dan mengawasi kepanitiaan lewat pemantauan progres berkala</li><li>Merampingkan struktur himpunan dan program kerja sebagai bentuk penyesuaian terhadap padatnya kuliah pengurus (60% praktik, 40% teori), supaya setiap program berjalan lebih efektif</li><li>Menjadikan himpunan penyedia utama poin keaktifan TAK, syarat kelulusan</li></ul>
+<details><summary>Enam program kerja utama</summary><dl class="baris"><div><dt>Legacy, orientasi jurusan berbasis LKMM</dt><dd>43 peserta</dd></div><div><dt>AIS Champ, 6 cabang lomba</dt><dd>38 peserta</dd></div><div><dt>Welcoming Party</dt><dd>Rangkaian PKKMB</dd></div><div><dt>Kuliah umum</dt><dd>Etika profesi</dd></div><div><dt>Spectrum &amp; SIA Talk</dt><dd>Bersama alumni</dd></div><div><dt>Kunjungan industri</dt><dd>PT Amerta Indah Otsuka, Sukabumi</dd></div></dl></details></div></article></div>
+<div data-dari="kiri"><article class="kp putih hima idx"><div class="gulir"><div class="jalur" tabindex="0" role="group" aria-label="Foto company visit IDX"><button class="lb"><img src="foto/idx-peserta.webp" width="1600" height="900" loading="lazy" alt="Foto bersama peserta company visit di Main Hall Bursa Efek Indonesia"></button><button class="lb"><img src="foto/idx-plakat.webp" width="1600" height="900" loading="lazy" alt="Penyerahan plakat penghargaan kepada Indonesia Stock Exchange"></button><button class="lb"><img src="foto/idx-diskusi.webp" width="1600" height="900" loading="lazy" alt="Berbincang di Main Hall Bursa Efek Indonesia"></button></div><div class="pilih" role="group" aria-label="Pilih foto company visit IDX"><button aria-pressed="true">Peserta</button><button aria-pressed="false">Plakat</button><button aria-pressed="false">Diskusi</button></div></div><div><h3>Ketua Panitia, Company Visit IDX</h3><p>Youth Ranger Indonesia Jawa Barat</p><ul class="poin"><li>Menghubungi Bursa Efek Indonesia (IDX) sebagai Public Relations sampai kunjungan terlaksana</li><li>Memimpin panitia kunjungan untuk mahasiswa dari berbagai universitas</li><li>Berdiskusi dengan pihak bursa tentang kondisi Indonesia saat ini dan arah bursa menuju 2029, sejalan dengan visi Indonesia Emas</li></ul></div></article></div>
+<div class="dua">
+<article class="kp putih"><button class="lb"><img src="foto/bm-icb.webp" width="1700" height="809" style="aspect-ratio:2.1;object-fit:cover" alt="Foto bersama anggota Badan Mentoring di acara Islamic Character Building"></button><div class="kop" style="margin-top:22px"><figure class="logo" data-foto="badan-mentoring" data-map="logo" data-ket="Logo Badan Mentoring" data-r="1"></figure><div><h3>Human Capital, Badan Mentoring</h3><p>Januari 2025 sampai sekarang</p></div></div><ul class="poin"><li>Mengevaluasi kinerja 60 anggota</li><li>Menyusun penilaian berbasis KPI dengan indikator umum dan indikator tugas per divisi</li><li>Mengukur pencapaian target tiap divisi</li><li>Asisten mata kuliah Agama Islam di 2 kelas pada 2025</li></ul></article>
+<article class="kp putih"><button class="lb"><img src="foto/yri-studio.webp" width="1500" height="836" style="aspect-ratio:2.1;object-fit:cover;object-position:50% 40%" alt="Foto studio pengurus Youth Ranger Jawa Barat"></button><div class="kop" style="margin-top:22px"><figure class="logo lebar" data-foto="youth-ranger-jawa-barat" data-map="logo" data-ket="Logo Youth Ranger" data-r="2.5"></figure><div><h3>Public Relations, Youth Ranger Indonesia Jawa Barat</h3><p><i data-isi="periodeYouthRanger" data-ket="periode"></i></p></div></div><ul class="poin"><li>Terpilih sebagai Best Staff of Public Relations, September 2026</li><li>Mengelola balasan DM dan komentar Instagram organisasi</li><li>Menjalin komunikasi dengan perusahaan mitra seperti IDX, PT Amerta Indah Otsuka, dan Allianz</li></ul></article>
+<article class="kp putih"><button class="lb"><img src="foto/himadisa-2025.webp" width="1500" height="651" style="aspect-ratio:2.1;object-fit:cover" alt="Foto bersama pengurus HIMADISA 2025"></button><h3>Staf Divisi Internal, HIMADISA</h3><p>Januari sampai Desember 2025</p><ul class="poin"><li>Mencatat data dan menyusun timeline program kerja</li><li>Mengevaluasi divisi Penristek dan memimpin rapat koordinasi</li><li>Mengawal Bedah Tugas Akhir, talk show alumni yang diikuti 73 mahasiswa</li></ul></article>
+<article class="kp putih"><button class="lb"><img src="foto/kabinet.webp" width="1280" height="720" style="aspect-ratio:2.1;object-fit:cover;object-position:50% 60%" alt="Foto kabinet BES-AS di lapangan sekolah"></button><h3>Presiden BES-AS, SMA IT Ash-Shiddiiqi</h3><p>2022 sampai 2023</p><ul class="poin"><li>Memimpin 60 pengurus lintas departemen dalam 32 program kerja</li><li>Menginisiasi Ash-Shiddiiqi Competition pertama, tingkat provinsi</li><li>Membenahi pendataan organisasi dan menjalankan bakti sosial</li></ul></article>
+</div>
+<details class="kp putih panitia"><summary>Kepanitiaan dan acara</summary><dl class="baris"><div><dt>Ketua koordinator tim evaluasi Legacy, HIMADISA</dt><dd>2025</dd></div><div><dt>Staf humas, talk Transformasi AI, Logika, dan Karier</dt><dd>2025</dd></div><div><dt>Master of ceremony, talk Transformasi AI, Logika, dan Karier</dt><dd>2025</dd></div><div><dt>Moderator Character Development, HIMADISA</dt><dd>2025</dd></div><div><dt>Staf logistik AIS Champ dan Spectrum</dt><dd>2024</dd></div><div><dt>Master of ceremony Wisuda Tahfidz</dt><dd>2023</dd></div><div><dt>Master of ceremony Musabaqah Hifdzil Quran</dt><dd>2023</dd></div></dl></details></div></div>
+<div class="album" role="group" aria-label="Galeri foto kegiatan"><div class="geser" tabindex="0">
+<figure><button class="lb"><img loading="lazy" src="foto/pengukuhan.webp" width="1164" height="1444" style="object-position:50% 0" alt="Pembacaan SK kepengurusan oleh Ketua Himpunan HIMADISA Faris Ayyas Auzan dan sumpah janji pengurus, Fakultas Ilmu Terapan Telkom University"></button><figcaption>Pengukuhan himpunan HIMADISA</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/kepanitiaan.webp" width="1280" height="720" alt="Foto bersama panitia Legacy di taman kampus"></button><figcaption>Kepanitiaan Legacy 2026</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/pakta.webp" width="1280" height="720" alt="Foto bersama setelah penandatanganan pakta integritas organisasi kemahasiswaan 2026"></button><figcaption>Pakta integritas ketua himpunan Fakultas Ilmu Terapan</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/moderator.webp" width="1170" height="900" style="object-position:50% 40%" alt="Moderator duduk memegang mikrofon di acara Character Development"></button><figcaption>Moderator Character Development 2025</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/yri-bersama.webp" width="1170" height="589" style="object-position:70% 50%" alt="Pengurus Youth Ranger Jawa Barat duduk bersama di meja makan"></button><figcaption>Kebersamaan Public Relations, Youth Ranger Jawa Barat</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/spectrum.webp" width="1200" height="675" style="object-position:50% 60%" alt="Foto bersama peserta dan panitia Spectrum"></button><figcaption>Spectrum</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/otsuka.webp" width="1500" height="1125" style="object-position:70% 70%" alt="Foto bersama peserta kunjungan industri di depan gedung Pocari Sweat"></button><figcaption>Kunjungan industri Otsuka</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/idx.webp" width="1170" height="644" style="object-position:50% 60%" alt="Foto bersama di depan papan bursa saham"></button><figcaption>Company visit IDX</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/musabaqah.webp" width="1200" height="1181" style="object-position:50% 60%" alt="Dua pembawa acara di acara Musabaqah Ash-Shiddiiqi"></button><figcaption>Master of ceremony Musabaqah</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/bm-icb.webp" width="1700" height="809" style="object-position:50% 60%" alt="Anggota Badan Mentoring di acara Islamic Character Building"></button><figcaption>Islamic Character Building, Badan Mentoring</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/asisten-agama.webp" width="956" height="1700" style="object-position:50% 47%" alt="Berdiri di depan auditorium saat kegiatan pembelajaran asisten mata kuliah Agama Islam"></button><figcaption>Asisten mata kuliah Agama Islam, Telkom University, 2025</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/abdimas-guru.webp" width="1800" height="1350" style="object-position:50% 60%" alt="Tim pengabdian masyarakat dan guru SDIT Fithrah Insani 2 berfoto dengan pose hati di ruang kelas"></button><figcaption>Pengabdian masyarakat AR Kublox, SDIT Fithrah Insani 2, 2026</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/legacy.webp" width="1017" height="1280" style="object-position:50% 80%" alt="Tim panitia Legacy difoto dari atas"></button><figcaption>Evaluasi tim Legacy 2025</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/mc.webp" width="1280" height="854" alt="Foto bersama di panggung setelah acara"></button><figcaption>Master of ceremony</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/kuliah-umum.webp" width="896" height="549" style="object-position:62% 60%" alt="Foto bersama narasumber dan peserta Kuliah Umum Etika Profesi di Aula Fakultas Ilmu Terapan"></button><figcaption>Kuliah Umum Etika Profesi, Juni 2026</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/sd-kepsek.webp" width="1455" height="1490" style="object-position:50% 75%" alt="Foto bersama kepala sekolah di ruang piala"></button><figcaption>Pengajuan program mengajar, Khidmah Ijtima'iyah</figcaption></figure>
+<figure><button class="lb"><img loading="lazy" src="foto/sertijab.webp" width="1280" height="720" alt="Serah terima jabatan pengurus BES-AS di lapangan sekolah"></button><figcaption>Serah terima jabatan BES-AS</figcaption></figure>
+</div><div class="panah"><button data-ke="-1">Sebelumnya</button><button data-ke="1">Berikutnya</button></div></div>
+</section>
+
+<section class="band" id="bahasa" data-bg="#1b3140"><div class="dalam"><h2>Bahasa</h2><ul class="sapa">
+<li><span lang="id">Halo</span><h3>Indonesia</h3><p>Penutur asli</p></li><li><span lang="en">Hello</span><h3>Inggris</h3><p>Skor EPrT <i data-isi="eprt" data-ket="skor"></i></p></li><li><span lang="ar" dir="rtl">مرحبا</span><h3>Arab</h3><p>Dasar</p></li></ul></div></section>
+
+<section class="band" id="kontak" data-bg="#000"><canvas class="rakit" aria-hidden="true"></canvas><div class="dalam hubungi"><h2>Hubungi Faris</h2>
+<ul class="tautan"><li><a data-tautan="email" data-ikon="gmail"><span class="lg"></span><b>Gmail</b><span class="nilai"></span></a></li><li><a data-tautan="whatsapp" data-ikon="whatsapp"><span class="lg"></span><b>WhatsApp</b><span class="nilai"></span></a></li><li><a data-tautan="instagram" data-ikon="instagram"><span class="lg"></span><b>Instagram</b><span class="nilai"></span></a></li><li><a data-tautan="linkedin" data-ikon="linkedin"><span class="lg"></span><b>LinkedIn</b><span class="nilai"></span></a></li><li><a data-tautan="github" data-ikon="github"><span class="lg"></span><b>GitHub</b><span class="nilai"></span></a></li><li hidden><a data-tautan="x" data-ikon="x"><span class="lg"></span><b>X</b><span class="nilai"></span></a></li></ul>
+<footer><address><b>Domisili</b><i data-isi="domisili" data-ket="alamat"></i></address><span>Faris Ayyas Auzan, 2026</span><a href="#awal">Kembali ke atas</a></footer></div></section>
+</main>
+<dialog data-lenis-prevent aria-label="Foto ukuran penuh"><img alt=""><div><span></span><button>Tutup</button></div></dialog>
+<script>window.ADA=["foto/himadisa.webp", "foto/persona-sehari-hari.webp", "foto/tentang-saya.webp", "logo/badan-mentoring.png", "logo/d3-sistem-informasi-akuntansi.png", "logo/himadisa.png", "logo/youth-ranger-jawa-barat.png"]</script>
+<script src="lib/gsap.min.js"></script>
+<script src="lib/ScrollTrigger.min.js"></script>
+<script src="lib/SplitText.min.js"></script>
+<script src="lib/lenis.min.js"></script>
+<script src="data.js"></script>
+<script src="ikon.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
