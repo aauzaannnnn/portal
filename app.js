@@ -59,9 +59,9 @@ const titik=Array.from({length:N},(_,i)=>{const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y
 buatSprite();document.fonts?.load('700 62px Jakarta').then(()=>{buatSprite();lukisAngkasa(0);lukisOrbit()});
 
 /* 3b. Kolase perjalanan. Foto kegiatan di baris atas supaya paling kelihatan. Ganti isi folder "puzzle" untuk ganti foto */
-const URUT=['musabaqah','sertijab','sambutan','kepsek','sd-mengajar','kabinet', 'moderator','spectrum','rapat','sesi','otsuka','idx', 'kepanitiaan','pengukuhan','aula','tangan','legacy','studio', 'jaket','panggung','acara','mc','pakta','himadisa-2025'], CADANG=['sd-kepsek','himadisa','liga'];
-const URUT_HP=['spectrum','idx','otsuka','pengukuhan','sambutan','sd-mengajar','kepanitiaan','moderator'];
-const FOKUS={kabinet:'50% 60%',sertijab:'62% 30%',musabaqah:'45% 60%',negosiasi:'70% 60%',angkatan:'50% 40%',liga:'58% 50%','sd-mengajar':'55% 4%',sambutan:'48% 4%',moderator:'40% 30%',pengukuhan:'60% 40%',otsuka:'50% 60%',studio:'50% 30%',kepsek:'40% 8%',rapat:'60% 40%',legacy:'50% 85%',kepanitiaan:'50% 80%',spectrum:'50% 65%',idx:'50% 60%',himadisa:'50% 60%',lapangan:'50% 20%'};
+const URUT=['musabaqah','sertijab','sambutan','kepsek','sd-mengajar','kabinet', 'moderator','spectrum','rapat','sesi','otsuka','idx', 'kepanitiaan','podium','aula','tangan','legacy','studio', 'jaket','panggung','acara','mc','pakta','himadisa-2025'], CADANG=['sd-kepsek','himadisa','liga'];
+const URUT_HP=['spectrum','idx','podium','otsuka','sambutan','sd-mengajar','kepanitiaan','moderator'];
+const FOKUS={kabinet:'50% 60%',sertijab:'62% 30%',musabaqah:'45% 60%',negosiasi:'70% 60%',angkatan:'50% 40%',liga:'58% 50%','sd-mengajar':'55% 4%',sambutan:'48% 4%',moderator:'40% 30%',podium:'50% 12%',otsuka:'50% 60%',studio:'50% 30%',kepsek:'40% 8%',rapat:'60% 40%',legacy:'50% 85%',kepanitiaan:'50% 80%',spectrum:'50% 65%',idx:'50% 60%',himadisa:'50% 60%',lapangan:'50% 20%'};
 var pz=$('.puzzle');let pw=0,ph=0,phone=null;
 const keping=URUT.map((_,i)=>{const o=document.createElement('div'),d=document.createElement('div'),im=new Image();o.className='keping';im.alt='';im.decoding='async';d.append(im);o.append(d);pz.append(o);return{o,d,im,p:((i*47)%5-2)*16}});
 const pasang=(k,n)=>{k.n=n;k.im.src='puzzle/'+n+'.webp';k.im.style.objectPosition=FOKUS[n]||'50% 50%'};
@@ -158,7 +158,7 @@ if(window.gsap&&window.ScrollTrigger){
     for(const s of $$('[data-bg]'))ScrollTrigger.create({trigger:s,start:'top 55%',end:'bottom 55%',onToggle:t=>t.isActive&&gsap.to(document.body,{backgroundColor:s.dataset.bg,duration:1,overwrite:'auto'})});
     /* keping ganti foto satu per satu, jadi puzzle-nya selalu hidup */
     let giliran=0,antre=[...CADANG];const ganti=setInterval(()=>{if(!tampak||scrollY>40||document.hidden||!keping.length)return;
-      const aktif=keping.filter(k=>k.o.style.display!=='none'),k=aktif[(giliran++*7+1)%aktif.length],lama=k.n,baru=antre.shift();antre.push(lama);const im=new Image();
+      const aktif=keping.filter(k=>k.n!=='podium'&&k.o.style.display!=='none'),k=aktif[(giliran++*7+1)%aktif.length],lama=k.n,baru=antre.shift();antre.push(lama);const im=new Image();
       im.alt='';im.style.cssText='opacity:0;object-position:'+(FOKUS[baru]||'50% 50%');im.onload=()=>{k.d.append(im);gsap.to(im,{opacity:1,duration:1.6,ease:'sine.inOut',onComplete:()=>{pasang(k,baru);k.im.decode().catch(()=>{}).then(()=>im.remove())}})};im.src='puzzle/'+baru+'.webp'},2600);
 
     /* pembuka: huruf nama naik, foto datang dari segala sisi */
